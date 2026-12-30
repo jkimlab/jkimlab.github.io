@@ -101,3 +101,14 @@ a:focus-visible{outline:2px solid #1c652b;outline-offset:3px}
  .tool-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
  .section-head{flex-wrap:wrap}
 }
+ 
+/* Page heading hierarchy */
+.page-research .content > h1,
+.page-software .content > h1,
+.page-news .content > h1 {
+  font-size: 22px;
+  font-weight: 500;
+}
+.page-members .content > h2.wsite-content-title:not(.page-title) {
+  font-size: 19px;
+}
