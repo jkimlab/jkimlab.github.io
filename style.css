@@ -54,7 +54,7 @@
 .tool-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
 .tool-tile{display:flex;min-width:0;flex-flow:column;align-items:center;justify-content:space-between;gap:8px;background:#fff;border:1px solid var(--border);border-radius:4px;padding:12px 8px;text-align:center;font-weight:600}
 .tool-tile img{display:block;width:100%;height:56px;object-fit:contain}
-.tool-tile:hover{border-color:var(--green);background:var(--green-light)}
+.tool-tile:hover{background:var(--green-light)}
 .news-list{border-top:1px solid var(--border)}
 .news-row{display:grid;grid-template-columns:95px minmax(0,1fr);align-items:baseline;column-gap:12px;padding:11px 0;border-bottom:1px solid var(--border);font-size:14px}
 .news-date{color:var(--green-dark);font-weight:600;font-size:12px;font-variant-numeric:tabular-nums}
@@ -170,3 +170,17 @@ a:focus-visible{outline:2px solid #1c652b;outline-offset:3px}
   .prof-photo-wrap {display:flex; justify-content:center;}
   .content .prof-name {font-size:22px;}
 }
+
+/* Shared card style: dark green top edge, light green-gray other edges. */
+.panel,
+.tool-tile,
+.join-panel,
+.member-card,
+.alumni-list,
+.publication-year,
+.prof-panel {
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--green-dark);
+  border-radius: 5px;
+}
+.news-list { border-top: 3px solid var(--green-dark); }
