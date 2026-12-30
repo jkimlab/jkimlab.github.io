@@ -184,3 +184,15 @@ a:focus-visible{outline:2px solid #1c652b;outline-offset:3px}
   border-radius: 5px;
 }
 .news-list { border-top: 3px solid var(--green-dark); }
+
+/* More legible main navigation; preserve desktop alignment and mobile wrapping. */
+header nav { gap: 0 28px; }
+header nav a { font-size: 16px; white-space: nowrap; }
+@media(max-width:850px) {
+  header nav { gap: 0 18px; }
+  header nav a { font-size: 15px; }
+}
+@media(max-width:720px) {
+  header nav { gap: 0 12px; }
+  header nav a { font-size: 13px; }
+}
