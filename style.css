@@ -57,7 +57,7 @@
 .tool-tile:hover{background:var(--green-light)}
 .news-list{border-top:1px solid var(--border)}
 .news-row{display:grid;grid-template-columns:95px minmax(0,1fr);align-items:baseline;column-gap:12px;padding:11px 0;border-bottom:1px solid var(--border);font-size:14px}
-.news-date{color:var(--green-dark);font-weight:600;font-size:12px;font-variant-numeric:tabular-nums}
+.news-date{color:var(--green-dark);font-weight:600;font-size:inherit;font-variant-numeric:tabular-nums}
 .news-body{line-height:1.55}
 .join-panel{padding:20px;background:var(--green-light);border:1px solid var(--border);border-radius:4px;margin:16px 0 8px}
 .join-panel h2{padding:0}
