@@ -124,7 +124,7 @@ a:focus-visible{outline:2px solid #1c652b;outline-offset:3px}
 .page-members .member-group-title { margin-top: 18px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
 .member-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; margin: 12px 0 22px; }
 .member-card { display: flex; align-items: center; gap: 16px; min-width: 0; padding: 16px; background: var(--surface); border: 1px solid var(--border); border-radius: 5px; }
-.page-members .member-card .member-photo { width: 104px; height: 132px; object-fit: contain; flex: 0 0 104px; border: 1px solid #d5ddd3; background: #f7f8f6; border-radius: 3px; }
+.page-members .member-card .member-photo { width: 104px; height: 132px; object-fit: cover; object-position: center 35%; flex: 0 0 104px; border: 0; background: transparent; border-radius: 3px; }
 .member-info { min-width: 0; }
 .content .member-info h3, .content .alumni-row h3 { margin: 0; font: 700 15px/1.5 Tahoma,Geneva,sans-serif; color: var(--ink-strong); }
 .content .member-email { font-size: 13px; overflow-wrap:anywhere; }
